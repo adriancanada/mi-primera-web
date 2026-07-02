@@ -1,0 +1,190 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #f4ead8;
+    color: #333333;
+} 
+
+header {
+    background-color: #5c1f1f;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav {
+    background-color: #2b2b2b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #f0c36a;
+}
+
+main {
+    width: 85%;
+    margin: 25px auto;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.presentacion {
+    text-align: center;
+}
+
+.presentacion img {
+    width: 70%;
+    border: 6px solid #5c1f1f;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #5c1f1f;
+    text-align: center;
+}
+
+.plato {
+    width: 28%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 2%;
+    background-color: #fff7eb;
+    border: 1px solid #d8b88a;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.plato img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    /*border-radius: 8px;*/
+}
+
+.plato h3 {
+    color: #5c1f1f;
+}
+
+.plato span {
+    display: inline-block;
+    background-color: #5c1f1f;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #5c1f1f;
+    color: white;
+}
+
+td,
+th {
+    border: 1px solid #c9a36a;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f8ead2;
+}
+
+#galeria {
+    text-align: center;
+}
+
+#galeria img {
+    width: 250px;
+    height: 180px;
+    display: inline-block;
+    margin: 10px;
+    border: 3px solid brown;
+    border-radius: 10px;
+}
+
+#galeria img:hover {
+    transform: scale(2);
+    transition: 0.5s
+}
+
+form {
+    width: 60%;
+    margin: 0 auto;
+    background-color: #f8ead2;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 90px;
+}
+
+input[type="submit"] {
+    background-color: #5c1f1f;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #8a3333;
+}
+
+footer {
+    background-color: #2b2b2b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 768px){
+
+    .plato {
+        width: 100%;
+        display: block;
+        margin: 10px 0;
+    }
+
+}

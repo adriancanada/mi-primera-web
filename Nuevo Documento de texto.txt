@@ -1,0 +1,88 @@
+Requisitos de la práctica:
+--------------------------------
+Estructura general
+Crear una cabecera (header).
+Añadir un título principal.
+Añadir un subtítulo.
+Crear un menú de navegación (nav) con tres enlaces.
+Crear un contenido principal (main).
+Crear un pie de página (footer).
+
+
+Sección de presentación
+---------------------------
+Crear una sección con un título.
+Añadir un párrafo descriptivo.
+Insertar una imagen.
+Centrar el contenido de la sección.
+
+Sección "Nuestra carta"
+--------------------------
+Crear tres platos utilizando article o div.
+Cada plato debe contener:
+Una imagen.
+Un nombre.
+Una descripción.
+Un precio.
+Mostrar los tres platos en horizontal usando display: inline-block.
+
+
+Tabla de especialidades
+-----------------------------
+Crear una tabla con:
+Cabecera.
+Tres filas de datos.
+La tabla debe ocupar todo el ancho disponible.
+Centrar el texto de las celdas.
+Añadir bordes.
+Aplicar un color distinto a la cabecera.
+Aplicar colores alternos a las filas usando nth-child().
+
+Sección Galería
+-----------------------------
+Crear una galería de imágenes.
+
+Debe contener:
+Al menos 4 imágenes.
+Todas las imágenes del mismo tamaño.
+Imágenes relacionadas con el restaurante o la comida.
+
+Formulario de reserva
+----------------------------
+Crear un formulario con:
+Nombre.
+Número de personas.
+Fecha.
+Comentarios.
+Botón de envío.
+Hacer que los campos ocupen el 100% del ancho.
+Dar un color de fondo al formulario.
+
+CSS
+------------------
+Cambiar el color de fondo de la página.
+Cambiar la fuente de la web.
+Dar color a la cabecera.
+Centrar los textos de la cabecera.
+Dar color al menú.
+Quitar el subrayado de los enlaces.
+Cambiar el color de los enlaces al pasar el ratón (:hover).
+Dar color de fondo a las tarjetas de los platos.
+Añadir borde a las tarjetas.
+Añadir espacio interior (padding).
+Añadir espacio exterior (margin).
+Centrar los textos de las tarjetas.
+Dar estilo al botón.
+Cambiar el color del botón al pasar el ratón (:hover).
+Dar color al pie de página.
+Centrar el texto del pie de página
+
+Extra
+-----------------
+Redondear las imágenes con border-radius.
+Redondear las tarjetas.
+Añadir una sombra con box-shadow.
+Crear una cuarta tarjeta de plato.
+Añadir un mapa de Google al final de la página mediante un iframe.
+Añadir un logotipo en la cabecera.
+

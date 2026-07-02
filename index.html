@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurante La Plaza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Restaurante La Plaza</h1>
+    <p>Cocina casera desde 1985</p>
+</header>
+
+<nav>
+    <a href="#carta">Carta</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#reservas">Reservas</a>
+</nav>
+
+<main>
+
+    <section class="presentacion">
+        <h2>Comida tradicional</h2>
+        <p>
+            Disfruta de platos caseros preparados con productos frescos
+            y recetas de toda la vida.
+        </p>
+        <img src="foto1.jpg" alt="Interior del restaurante">
+    </section>
+
+    <section id="carta">
+        <h2>Nuestra carta</h2>
+
+        <article class="plato">
+            <img src="ensalada.jpg" alt="Ensalada">
+            <h3>Ensalada de la casa</h3>
+            <p>Lechuga, tomate, atún, huevo y aceitunas.</p>
+            <span>8,50 €</span>
+        </article>
+
+        <article class="plato">
+            <img src="paella.jpg" alt="Paella">
+            <h3>Paella mixta</h3>
+            <p>Arroz, marisco, pollo y verduras.</p>
+            <span>14,00 €</span>
+        </article>
+
+        <article class="plato">
+            <img src="tarta.jpg" alt="Tarta">
+            <h3>Tarta casera</h3>
+            <p>Postre elaborado cada día en nuestra cocina.</p>
+            <span>5,00 €</span>
+        </article>
+    </section>
+
+    <section id="especialidades">
+        <h2>Especialidades de la semana</h2>
+
+        <table>
+            <tr>
+                <th>Día</th>
+                <th>Plato</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Lunes</td>
+                <td>Lentejas caseras</td>
+                <td>9 €</td>
+            </tr>
+            <tr>
+                <td>Miércoles</td>
+                <td>Bacalao al horno</td>
+                <td>13 €</td>
+            </tr>
+            <tr>
+                <td>Viernes</td>
+                <td>Cachopo con patatas</td>
+                <td>15 €</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="galeria">
+    <h2>Galería</h2>
+
+    <img src="foto1.jpg" alt="Foto 1">
+    <img src="foto2.jpg" alt="Foto 2">
+    <img src="foto3.jpg" alt="Foto 3">
+    <img src="foto4.jpg" alt="Foto 4">
+    <img src="foto5.jpg" alt="Foto 5">
+    <img src="foto6.jpg" alt="Foto 6">
+</section>
+
+    <section id="reservas">
+        <h2>Reserva tu mesa</h2>
+
+        <form>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="personas">Número de personas</label>
+            <input type="number" id="personas" name="personas">
+
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha">
+
+            <label for="comentarios">Comentarios</label>
+            <textarea id="comentarios" name="comentarios"></textarea>
+
+            <input type="submit" value="Reservar">
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Calle Mayor 25 · Zaragoza · 976 000 000</p>
+</footer>
+
+</body>
+</html>
